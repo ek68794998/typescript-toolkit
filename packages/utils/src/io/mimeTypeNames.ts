@@ -26,14 +26,17 @@ export const asMimeTypeName = (value: unknown): MimeTypeName =>
 export const isMimeTypeName = (obj: unknown): obj is MimeTypeName =>
 	mimeTypeNameSchema.safeParse(obj).success;
 
-export const ApplicationJson: MimeTypeName = "application/json";
-export const ApplicationOctetStream: MimeTypeName = "application/octet-stream";
-export const ApplicationZip: MimeTypeName = "application/zip";
-export const ImageGif: MimeTypeName = "image/gif";
-export const ImageJpeg: MimeTypeName = "image/jpeg";
-export const ImagePng: MimeTypeName = "image/png";
-export const TextCsv: MimeTypeName = "text/csv";
-export const TextPlain: MimeTypeName = "text/plain";
-export const VideoMp4: MimeTypeName = "video/mp4";
-export const VideoMsVideo: MimeTypeName = "video/msvideo";
-export const VideoWmv: MimeTypeName = "video/x-ms-wmv";
+export const ApplicationJson =
+	"application/json" as const satisfies MimeTypeName;
+export const ApplicationOctetStream =
+	"application/octet-stream" as const satisfies MimeTypeName;
+export const ApplicationZip = "application/zip" as const satisfies MimeTypeName;
+export const ImageGif = "image/gif" as const satisfies MimeTypeName;
+export const ImageJpeg = "image/jpeg" as const satisfies MimeTypeName;
+export const ImagePng = "image/png" as const satisfies MimeTypeName;
+export const TextCss = "text/css" as const satisfies MimeTypeName;
+export const TextCsv = "text/csv" as const satisfies MimeTypeName;
+export const TextPlain = "text/plain" as const satisfies MimeTypeName;
+export const VideoMp4 = "video/mp4" as const satisfies MimeTypeName;
+export const VideoMsVideo = "video/msvideo" as const satisfies MimeTypeName;
+export const VideoWmv = "video/x-ms-wmv" as const satisfies MimeTypeName;
